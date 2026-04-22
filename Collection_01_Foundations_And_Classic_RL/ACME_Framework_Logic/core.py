@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 class AcmeActor:
     """
     ACME: DeepMind's framework for modular RL.
